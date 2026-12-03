@@ -1,0 +1,22 @@
+/* Awards and company experience. */
+.profile-section{margin-top:48px;margin-bottom:44px}
+.profile-section > h2{border-bottom:0;border-left:4px solid #0872bd;padding:3px 0 3px 14px;margin-bottom:25px;font-size:26px;color:#1d2229;letter-spacing:-.4px}
+.awards-list{margin:0;padding-left:24px;font-size:17px;line-height:1.85}
+.awards-list li{padding-left:2px;margin:7px 0}.awards-list strong{font-weight:650}
+.experience-card{background:#fff;border:1px solid #ececf0;border-radius:20px;padding:28px;box-shadow:0 1px 4px #20253208}
+.experience-list{list-style:none;padding:0;margin:0}
+.experience-item{display:grid;grid-template-columns:100px minmax(0,1fr);gap:20px}
+.experience-when{padding-top:13px;text-align:right;line-height:1.5;white-space:nowrap}
+.experience-start{display:block;font-size:15px;font-weight:650;font-variant-numeric:tabular-nums;color:#39424c}
+.experience-end{display:block;font-size:14px;color:#79808b}
+.experience-body{position:relative;min-width:0;border-left:2px solid #d4e4f6;padding:9px 0 32px 28px}
+.experience-item:last-child .experience-body{padding-bottom:6px;border-left-color:transparent}
+.experience-body::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border:2px solid #0872bd;border-radius:50%;background:white;box-sizing:border-box}
+.experience-head{display:flex;align-items:center;gap:17px;min-width:0}
+.experience-logo{width:68px;height:68px;flex:0 0 68px;background:white;border:1px solid #e9eaf0;border-radius:13px;padding:8px;display:flex;align-items:center;justify-content:center}
+.experience-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.experience-details{min-width:0}.experience-details h3{font-size:20px;font-weight:650;line-height:1.4;margin:0 0 4px;letter-spacing:-.2px;color:#252b33}
+.experience-role{font-size:16px;line-height:1.7;color:#777e88;margin:0}.experience-role strong{font-weight:600}.experience-role a{color:#0872bd}
+@media(min-width:621px){.experience-item:last-child .experience-body::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:18px;background:#d4e4f6}}
+@media(max-width:1000px){.nav-inner{justify-content:space-between}.nav-toggle{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:8px 24px 14px;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 8px 14px #00000005}.nav-links.is-open{display:flex}.nav-links a{padding:9px 0;border:0}.experience-card{padding:22px}.experience-item{grid-template-columns:88px minmax(0,1fr);gap:15px}.experience-body{padding-left:21px}.experience-head{gap:13px}.experience-logo{width:60px;height:60px;flex-basis:60px;padding:7px}.experience-details h3{font-size:19px}}
+@media(max-width:620px){.profile-section{margin-top:36px;margin-bottom:35px}.profile-section > h2{font-size:24px;margin-bottom:22px}.awards-list{font-size:16px;padding-left:21px;line-height:1.8}.awards-list li{margin:9px 0}.experience-card{padding:20px 17px;border-radius:17px}.experience-item{display:block;position:relative;padding-left:19px;border-left:2px solid #d4e4f6}.experience-item:last-child{border-left-color:transparent}.experience-when{padding-top:0;text-align:left;margin:0 0 10px}.experience-start{font-size:14px}.experience-body{border-left:0;padding:0 0 27px}.experience-item:last-child .experience-body{padding-bottom:2px}.experience-body::before{left:-26px;top:-30px}.experience-head{gap:13px;align-items:center}.experience-logo{width:60px;height:60px;flex-basis:60px}.experience-role{font-size:15px}.experience-details h3{font-size:19px}}

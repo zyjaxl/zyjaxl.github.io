@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zyjaxl.github.io/sitemap.xml
